@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LeaveDesk, case study by Desmond Poon</title>
+  <meta name="description" content="LeaveDesk is a leave-management web app Desmond Poon designed and built during his internship.">
+  <meta name="theme-color" content="#f6f6f3">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://leavedesk.github.io/Portfolio/leavedesk.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LeaveDesk, case study by Desmond Poon">
+  <meta property="og:description" content="LeaveDesk is a leave-management web app Desmond Poon designed and built during his internship.">
+  <meta property="og:url" content="https://leavedesk.github.io/Portfolio/leavedesk.html">
+  <meta property="og:image" content="https://leavedesk.github.io/Portfolio/assets/img/leavedesk-1.webp">
+  <link rel="preload" href="assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="index.html">Desmond Poon</a>
+    <span class="clock" data-clock>Singapore</span>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html#work" aria-current="page">Work</a>
+      <a href="about.html">About</a>
+      <a href="Desmond_Poon_Resume.pdf">Résumé</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article>
+  <header class="case-hero">
+    <div class="wrap">
+      <a class="back" href="index.html#work">&larr; All work</a>
+      <span class="label" style="display:block;margin-bottom:20px">Case study &middot; Internship</span>
+      <h1 class="display">LeaveDesk</h1>
+      <p class="lede">A leave-management web app I designed and built during my IT internship at Eye 2 Eye, to replace tracking leave by hand.</p>
+      <dl class="meta"><div><dt>Role</dt><dd>Design &amp; build</dd></div><div><dt>Stack</dt><dd>HTML, CSS, JavaScript, Firebase</dd></div><div><dt>Where</dt><dd>Eye 2 Eye, Jan &ndash; Aug 2026</dd></div><div><dt>Live</dt><dd><a href="https://leavedesk.github.io/LeaveDesk/" target="_blank" rel="noopener">leavedesk.github.io &nearr;</a></dd></div></dl>
+    </div>
+  </header>
+  <div class="wrap">
+
+    <figure class="case-shot reveal">
+      <figure class="frame">
+        <div class="frame-bar">leavedesk.github.io/LeaveDesk</div>
+        <img src="assets/img/leavedesk-1.webp" alt="LeaveDesk landing page" width="1536" height="711">
+      </figure>
+      <figcaption>The landing page. Short promise, two buttons, nothing else fighting for attention.</figcaption>
+    </figure>
+
+    <div class="cols">
+      <span class="label">The problem</span>
+      <div class="prose reveal">
+        <p>Tracking leave by hand works until it doesn't. Balances live in someone's head, approvals get buried in chat, and nobody notices two people booked the same week off until it's too late.</p>
+      </div>
+    </div>
+
+    <div class="cols" style="margin-top:40px">
+      <span class="label">What I built</span>
+      <div class="prose reveal">
+        <p>Two portals that share one database.</p>
+        <ul>
+          <li><strong>Employees</strong> request annual, medical or emergency leave and see their remaining balance straight away.</li>
+          <li><strong>Managers</strong> approve or reject with one click, or approve a batch at once, and can see their whole team.</li>
+          <li>A <strong>shared calendar</strong> shows who's away, flags overlapping leave, and lets managers add events every staff member can see.</li>
+          <li><strong>Firebase Authentication</strong> handles sign-in, and <strong>Firestore</strong> stores requests so changes show up for everyone without a refresh.</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="case-shot reveal">
+      <figure class="frame">
+        <div class="frame-bar">leavedesk.github.io/LeaveDesk/manager.html</div>
+        <img src="assets/img/leavedesk-2.webp" alt="LeaveDesk manager portal, team calendar tab" width="1525" height="711" loading="lazy">
+      </figure>
+      <figcaption>Manager view, calendar tab. Requests and staff live in the other two tabs.</figcaption>
+    </figure>
+
+    <div class="cols">
+      <span class="label">Decisions</span>
+      <div class="prose reveal">
+        <p><strong>No framework, no build step.</strong> Plain HTML, CSS and JavaScript with Firebase behind it. It hosts for free on GitHub Pages, and anyone at the company can open the code and follow it.</p>
+        <p><strong>Calm on purpose.</strong> A serif headline, off-white background and one green. HR tools are usually grey and stressful; I wanted this to feel like something you don't mind opening.</p>
+      </div>
+    </div>
+
+    <div class="cols" style="margin:40px 0 80px">
+      <span class="label">What I'd add next</span>
+      <div class="prose reveal">
+        <p>Email notifications when a request is approved, an export for payroll, and proper tests around the leave-balance maths, because that's the one part I'd least like to get wrong.</p>
+      </div>
+    </div>
+
+  </div>
+</article>
+
+<div class="wrap">
+  <a class="next-case" href="soul-linen.html">
+    <span class="label">Next project</span>
+    <span class="h2">Soul Linen &amp; Grace By Faith &rarr;</span>
+  </a>
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>&copy; <span data-year>2026</span> Desmond Poon. Designed and hand-coded by me, no templates.</span>
+    <span><a href="mailto:desmondpoon24@gmail.com">desmondpoon24@gmail.com</a></span>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
